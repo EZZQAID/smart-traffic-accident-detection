@@ -1,0 +1,18 @@
+{
+  "classes": [
+    "ACCIDENT",
+    "AGGRESSIVE",
+    "NORMAL"
+  ],
+  "sensor_cols": [
+    "ax",
+    "ay",
+    "az",
+    "gx",
+    "gy",
+    "gz"
+  ],
+  "window_samples": 100,
+  "sample_rate": 50,
+  "window_sec": 2
+}
